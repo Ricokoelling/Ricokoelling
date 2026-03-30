@@ -22,7 +22,7 @@ Ich lerne schnell, arbeite sorgfältig und ich mag Probleme, die sich nicht auf 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-000000?style=flat-square&logo=vercel&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-F05032?style=flat-square&logo=n8n&logoColor=orange)
 
 ---
 
