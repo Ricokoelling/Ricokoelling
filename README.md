@@ -31,7 +31,7 @@ Ich lerne schnell, arbeite sorgfältig – und ich mag Probleme, die sich nicht 
 ### 📄 Bachelorarbeit – NiCad Erweiterung mit Jimple
 > Erkennung von Code-Clones in Java-Programmen durch Integration von Jimple in das NiCad-Framework.
 
-Jimple ist eine vereinfachte Zwischensprache für Java (Soot-Framework). NiCad ist ein bewährtes Tool zur Clone-Erkennung aber ohne nativen Jimple-Support. Meine Arbeit schließt diese Lücke.
+Jimple ist eine vereinfachte Zwischensprache für Java (Soot-Framework). NiCad ist ein bewährtes Tool zur Clone-Erkennung – aber ohne nativen Jimple-Support. Meine Arbeit schließt diese Lücke.
 
 **Stack:** `Java` · `Shell` · `TxL`  
 🔗 [GitHub](https://github.com/Ricokoelling)
@@ -53,3 +53,8 @@ Ich arbeite aktiv mit **Next.js**, **Vite**, **Vercel** (inkl. Serverless Functi
 eigene Projekte sind in Arbeit. Stay tuned.
 
 ---
+
+## 📬 Kontakt
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:83014388+Ricokoelling@users.noreply.github.com)
+[![GitHub](https://img.shields.io/badge/Ricokoelling-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ricokoelling)
