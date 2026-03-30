@@ -53,8 +53,3 @@ Ich arbeite aktiv mit **Next.js**, **Vite**, **Vercel** (inkl. Serverless Functi
 eigene Projekte sind in Arbeit. Stay tuned.
 
 ---
-
-## 📬 Kontakt
-
-[![Email](https://img.shields.io/badge/rico.koelling@gmx.de-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rico.koelling@gmx.de)
-[![GitHub](https://img.shields.io/badge/Ricokoelling-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ricokoelling)
